@@ -34,7 +34,7 @@ morpheme-ish splits for rarer shapes ("happ|il|y", "th|umb"), and it falls
 back to raw bytes for punctuation it saw too rarely to merge.
 
 **A modern decoder-only transformer** ([forge/model.py](forge/model.py)).
-Rotary position embeddings, RMSNorm, SwiGLU with the 2/3 rule, no biases,
+Rotary position embeddings ([Su et al. 2021, arXiv:2104.09864](https://arxiv.org/abs/2104.09864)), RMSNorm, SwiGLU with the 2/3 rule, no biases,
 weight-tied head, GPT-2-style scaled init on residual projections. The test
 suite ([tests/test_model.py](tests/test_model.py)) checks the things that
 silently rot: RoPE preserves vector norms and makes attention scores depend
@@ -98,8 +98,7 @@ level across all ten runs and every checkpoint,
 L(C) = 1.08e6 · C^(-0.435) + 1.79
 
 over 63 frontier points, which says each doubling of compute on this laptop
-buys about 26% of the remaining distance to the floor. Chinchilla's shape, at
-one hundred-millionth the budget. (Fit code:
+buys about 26% of the remaining distance to the floor. The shape of [Chinchilla's finding (Hoffmann et al. 2022, arXiv:2203.15556)](https://arxiv.org/abs/2203.15556), at one hundred-millionth the budget. (Fit code:
 [scripts/fit_scaling.py](scripts/fit_scaling.py).)
 
 ## The tier I had to throw away
