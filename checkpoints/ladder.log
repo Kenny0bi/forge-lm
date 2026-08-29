@@ -1,0 +1,232 @@
+=== budget20 xs ===
+calibration: 0.27s/micro-step, budget 20 min -> 1116 optimizer steps
+model xs: 356,736 params, dim 64, 2 layers | 16,384 tokens/step
+xs step 50/1116 | val 6.8795 | 15,422 tok/s | 0.9 min
+xs step 100/1116 | val 5.8202 | 15,574 tok/s | 1.8 min
+xs step 150/1116 | val 5.1715 | 15,823 tok/s | 2.6 min
+xs step 200/1116 | val 4.6342 | 15,904 tok/s | 3.4 min
+xs step 250/1116 | val 4.3008 | 15,636 tok/s | 4.4 min
+xs step 300/1116 | val 4.0793 | 15,349 tok/s | 5.3 min
+xs step 350/1116 | val 3.9218 | 15,240 tok/s | 6.3 min
+xs step 400/1116 | val 3.8130 | 15,248 tok/s | 7.2 min
+xs step 450/1116 | val 3.7300 | 15,242 tok/s | 8.1 min
+xs step 500/1116 | val 3.6651 | 15,227 tok/s | 9.0 min
+xs step 550/1116 | val 3.6084 | 15,221 tok/s | 9.9 min
+xs step 600/1116 | val 3.5640 | 15,195 tok/s | 10.8 min
+xs step 650/1116 | val 3.5299 | 15,106 tok/s | 11.7 min
+xs step 700/1116 | val 3.4979 | 14,963 tok/s | 12.8 min
+xs step 750/1116 | val 3.4737 | 14,823 tok/s | 13.8 min
+xs step 800/1116 | val 3.4518 | 14,826 tok/s | 14.7 min
+xs step 850/1116 | val 3.4370 | 14,845 tok/s | 15.6 min
+xs step 900/1116 | val 3.4229 | 14,866 tok/s | 16.5 min
+xs step 950/1116 | val 3.4114 | 14,750 tok/s | 17.6 min
+xs step 1000/1116 | val 3.4030 | 14,626 tok/s | 18.7 min
+xs step 1050/1116 | val 3.3947 | 14,399 tok/s | 19.9 min
+xs step 1100/1116 | val 3.3887 | 14,233 tok/s | 21.1 min
+xs step 1116/1116 | val 3.3865 | 14,181 tok/s | 21.5 min
+--- sample ---
+<|endoftext|>
+One day, a little girl named Tim wanted to go home. Tom was happy to be on his toys. He was very very high. He said, "Let's have to play together. I want to help you help. Can you show you."
+But Tim was brave. She saw a small town again. He wanted to sit down the air. He asked his mom. The bird was happy to play together.
+The bird looked, and looked at the tree. He went away, but she was angry. She opened the water and was happy to make his friends. It was a big, and the cat. The dog ran home, and the girl were happy.
+<|endoftext|>
+=== budget20 s ===
+calibration: 3.68s/micro-step, budget 20 min -> 81 optimizer steps
+model s: 1,279,232 params, dim 128, 4 layers | 16,384 tokens/step
+s step 50/81 | val 5.6414 | 2,665 tok/s | 5.1 min
+s step 81/81 | val 5.4059 | 2,768 tok/s | 8.0 min
+--- sample ---
+<|endoftext|> of play the park, is that he to make the bird to it.'s the little he he named,. One day and, to for the boy!" I to. is had, of saw and. he was a his with her of the girl. They could. " it it of the best's mom,. to find a "I to to was happy and of.
+ that her tree saw the, Tim and to make a big his.
+OnceThe he named to had a new a, he was that a time, the little was day Tim. They did and.
+ I to, but the little happy on,, The little play with to I were upon a but the friends were fun her of the garden. the big, there was, that to on not to help it said they is not the sun.
+
+ was a long. He was a their his back day, He had it the little!" saw you in the them.
+<|endoftext|>
+=== budget20 m ===
+calibration: 3.71s/micro-step, budget 20 min -> 80 optimizer steps
+model m: 5,721,600 params, dim 256, 6 layers | 16,384 tokens/step
+m step 50/80 | val 4.5588 | 1,770 tok/s | 7.7 min
+m step 80/80 | val 4.3361 | 1,687 tok/s | 13.0 min
+--- sample ---
+<|endoftext|>
+Once upon a big tree named was a big tree. I would like the room.
+Sam went to play, a big the ball. The little bird said, "I loved to play with a big, I The the little girl could not a time, the bird named Tim. The new things!"
+One day, a time, "<|endoftext|>
+=== budget20 l ===
+calibration: 4.29s/micro-step, budget 20 min -> 69 optimizer steps
+model l: 15,735,552 params, dim 384, 8 layers | 16,384 tokens/step
+l step 50/69 | val 4.4027 | 707 tok/s | 19.3 min
+l step 69/69 | val 4.2399 | 594 tok/s | 31.7 min
+--- sample ---
+<|endoftext|>
+One day, there was very happy. They were very happy. Lucy had a little bird on the park. He tried to play with his mom. She went to help the bird. They said, Lily are are very happy because he named Max. It was very proud of the tree.
+<|endoftext|>
+=== budget20 xl ===
+calibration: 17.27s/micro-step, budget 20 min -> 20 optimizer steps
+model xl: 33,238,016 params, dim 512, 10 layers | 16,384 tokens/step
+xl step 20/20 | val 5.6453 | 306 tok/s | 17.8 min
+--- sample ---
+<|endoftext|> and and to little and the the of. They there. The,, and all the the a saw big the is a on.
+ They. He so is and with. He but very to. They.
+
+
+ a wanted and went he a<|endoftext|>
+=== budget60 xs ===
+calibration: 0.29s/micro-step, budget 60 min -> 3115 optimizer steps
+model xs: 356,736 params, dim 64, 2 layers | 16,384 tokens/step
+xs step 50/3115 | val 7.6658 | 14,338 tok/s | 1.0 min
+xs step 100/3115 | val 6.2891 | 14,328 tok/s | 1.9 min
+xs step 150/3115 | val 5.5172 | 14,336 tok/s | 2.9 min
+xs step 200/3115 | val 4.8873 | 10,897 tok/s | 5.0 min
+xs step 250/3115 | val 4.4390 | 11,407 tok/s | 6.0 min
+xs step 300/3115 | val 4.1631 | 11,784 tok/s | 7.0 min
+xs step 350/3115 | val 3.9739 | 12,067 tok/s | 7.9 min
+xs step 400/3115 | val 3.8350 | 12,291 tok/s | 8.9 min
+xs step 450/3115 | val 3.7270 | 12,467 tok/s | 9.9 min
+xs step 500/3115 | val 3.6417 | 11,395 tok/s | 12.0 min
+xs step 550/3115 | val 3.5690 | 11,566 tok/s | 13.0 min
+xs step 600/3115 | val 3.5060 | 11,767 tok/s | 13.9 min
+xs step 650/3115 | val 3.4520 | 11,960 tok/s | 14.8 min
+xs step 700/3115 | val 3.4032 | 12,111 tok/s | 15.8 min
+xs step 750/3115 | val 3.3559 | 12,285 tok/s | 16.7 min
+xs step 800/3115 | val 3.3149 | 12,441 tok/s | 17.6 min
+xs step 850/3115 | val 3.2769 | 10,472 tok/s | 22.2 min
+xs step 900/3115 | val 3.2422 | 10,577 tok/s | 23.2 min
+xs step 950/3115 | val 3.2089 | 10,771 tok/s | 24.1 min
+xs step 1000/3115 | val 3.1788 | 10,960 tok/s | 24.9 min
+xs step 1050/3115 | val 3.1494 | 11,134 tok/s | 25.8 min
+xs step 1100/3115 | val 3.1247 | 11,295 tok/s | 26.6 min
+xs step 1150/3115 | val 3.1025 | 11,440 tok/s | 27.5 min
+xs step 1200/3115 | val 3.0809 | 11,559 tok/s | 28.3 min
+xs step 1250/3115 | val 3.0620 | 11,697 tok/s | 29.2 min
+xs step 1300/3115 | val 3.0411 | 11,835 tok/s | 30.0 min
+xs step 1350/3115 | val 3.0246 | 11,966 tok/s | 30.8 min
+xs step 1400/3115 | val 3.0087 | 12,092 tok/s | 31.6 min
+xs step 1450/3115 | val 2.9927 | 12,209 tok/s | 32.4 min
+xs step 1500/3115 | val 2.9779 | 12,322 tok/s | 33.2 min
+xs step 1550/3115 | val 2.9670 | 12,427 tok/s | 34.1 min
+xs step 1600/3115 | val 2.9548 | 12,531 tok/s | 34.9 min
+xs step 1650/3115 | val 2.9402 | 12,623 tok/s | 35.7 min
+xs step 1700/3115 | val 2.9313 | 12,714 tok/s | 36.5 min
+xs step 1750/3115 | val 2.9226 | 12,799 tok/s | 37.3 min
+xs step 1800/3115 | val 2.9109 | 12,887 tok/s | 38.1 min
+xs step 1850/3115 | val 2.8999 | 12,961 tok/s | 39.0 min
+xs step 1900/3115 | val 2.8937 | 13,042 tok/s | 39.8 min
+xs step 1950/3115 | val 2.8836 | 13,120 tok/s | 40.6 min
+xs step 2000/3115 | val 2.8776 | 13,194 tok/s | 41.4 min
+xs step 2050/3115 | val 2.8704 | 13,265 tok/s | 42.2 min
+xs step 2100/3115 | val 2.8646 | 13,335 tok/s | 43.0 min
+xs step 2150/3115 | val 2.8589 | 13,400 tok/s | 43.8 min
+xs step 2200/3115 | val 2.8528 | 13,464 tok/s | 44.6 min
+xs step 2250/3115 | val 2.8479 | 13,522 tok/s | 45.4 min
+xs step 2300/3115 | val 2.8415 | 13,579 tok/s | 46.3 min
+xs step 2350/3115 | val 2.8390 | 13,634 tok/s | 47.1 min
+xs step 2400/3115 | val 2.8332 | 13,687 tok/s | 47.9 min
+xs step 2450/3115 | val 2.8297 | 13,738 tok/s | 48.7 min
+xs step 2500/3115 | val 2.8269 | 13,789 tok/s | 49.5 min
+xs step 2550/3115 | val 2.8238 | 13,837 tok/s | 50.3 min
+xs step 2600/3115 | val 2.8207 | 13,884 tok/s | 51.1 min
+xs step 2650/3115 | val 2.8171 | 13,928 tok/s | 52.0 min
+xs step 2700/3115 | val 2.8148 | 13,972 tok/s | 52.8 min
+xs step 2750/3115 | val 2.8125 | 14,015 tok/s | 53.6 min
+xs step 2800/3115 | val 2.8102 | 14,056 tok/s | 54.4 min
+xs step 2850/3115 | val 2.8087 | 14,096 tok/s | 55.2 min
+xs step 2900/3115 | val 2.8066 | 14,136 tok/s | 56.0 min
+xs step 2950/3115 | val 2.8049 | 14,173 tok/s | 56.8 min
+xs step 3000/3115 | val 2.8029 | 14,210 tok/s | 57.6 min
+xs step 3050/3115 | val 2.8008 | 14,247 tok/s | 58.5 min
+xs step 3100/3115 | val 2.7987 | 14,285 tok/s | 59.3 min
+xs step 3115/3115 | val 2.7989 | 14,291 tok/s | 59.5 min
+--- sample ---
+<|endoftext|>
+One day, a boy named Tim went to the store with his mom. They saw a small box near the box. The box was not a box. Tim was very sad. He wanted to play with his toys.
+Tim saw a big box near a tree. He asked his friends, "Tim, let's play by the box. You are so pretty, and we need to come to the box. My car is very fast. The box is big and shiny and a big, scary dog. Do you like to fly?" Tim said, "Yes, I will help you. We can help you."
+Tim was very happy. He said, "I can teach you to play with my ball?"
+Tim looked at the ball. "I'm sorry, Tim. I will be fun and be careful!" Tim said. Tim made the ball very happy and said, "I love you." So, Tim and Sam both went back to Tom's house.
+Tim's
+=== budget60 s ===
+calibration: 0.59s/micro-step, budget 60 min -> 1536 optimizer steps
+model s: 1,279,232 params, dim 128, 4 layers | 16,384 tokens/step
+s step 50/1536 | val 6.0700 | 7,060 tok/s | 1.9 min
+s step 100/1536 | val 4.6312 | 7,031 tok/s | 3.9 min
+s step 150/1536 | val 3.9911 | 7,024 tok/s | 5.8 min
+s step 200/1536 | val 3.6656 | 7,018 tok/s | 7.8 min
+s step 250/1536 | val 3.4534 | 7,010 tok/s | 9.7 min
+s step 300/1536 | val 3.2956 | 7,005 tok/s | 11.7 min
+s step 350/1536 | val 3.1763 | 7,047 tok/s | 13.6 min
+s step 400/1536 | val 3.0815 | 7,130 tok/s | 15.3 min
+s step 450/1536 | val 3.0059 | 7,194 tok/s | 17.1 min
+s step 500/1536 | val 2.9370 | 7,223 tok/s | 18.9 min
+s step 550/1536 | val 2.8716 | 7,224 tok/s | 20.8 min
+s step 600/1536 | val 2.8184 | 7,215 tok/s | 22.7 min
+s step 650/1536 | val 2.7735 | 7,220 tok/s | 24.6 min
+s step 700/1536 | val 2.7297 | 7,206 tok/s | 26.5 min
+s step 750/1536 | val 2.6987 | 7,095 tok/s | 28.9 min
+s step 800/1536 | val 2.6694 | 7,008 tok/s | 31.2 min
+s step 850/1536 | val 2.6424 | 6,957 tok/s | 33.4 min
+s step 900/1536 | val 2.6136 | 6,824 tok/s | 36.0 min
+s step 950/1536 | val 2.5952 | 6,583 tok/s | 39.4 min
+s step 1000/1536 | val 2.5748 | 6,505 tok/s | 42.0 min
+s step 1050/1536 | val 2.5538 | 6,481 tok/s | 44.2 min
+s step 1100/1536 | val 2.5418 | 6,458 tok/s | 46.5 min
+s step 1150/1536 | val 2.5273 | 6,437 tok/s | 48.8 min
+s step 1200/1536 | val 2.5161 | 6,418 tok/s | 51.1 min
+s step 1250/1536 | val 2.5058 | 6,400 tok/s | 53.3 min
+s step 1300/1536 | val 2.4964 | 6,326 tok/s | 56.1 min
+s step 1350/1536 | val 2.4895 | 6,263 tok/s | 58.9 min
+s step 1400/1536 | val 2.4845 | 6,261 tok/s | 61.1 min
+s step 1450/1536 | val 2.4774 | 6,247 tok/s | 63.4 min
+s step 1500/1536 | val 2.4726 | 6,096 tok/s | 67.2 min
+s step 1536/1536 | val 2.4702 | 6,039 tok/s | 69.5 min
+--- sample ---
+<|endoftext|>
+Once upon a time, there was a little girl named Lily. She had a big, red ball. One day, she decided to play with her toy toys to play with. Lily was very excited. She wanted to play with her toys.
+But then, something unexpected happened. A big, colorful bird flew down and said, "I am a big bear! I am a big, pink bird. I will give you a big hug." The bird was happy to help the cat. Lily and the bird were happy, and they all loved the bird.
+<|endoftext|>
+=== budget60 m ===
+calibration: 1.95s/micro-step, budget 60 min -> 460 optimizer steps
+model m: 5,721,600 params, dim 256, 6 layers | 16,384 tokens/step
+m step 50/460 | val 4.3657 | 1,347 tok/s | 10.1 min
+m step 100/460 | val 3.5841 | 1,360 tok/s | 20.1 min
+m step 150/460 | val 3.2275 | 1,517 tok/s | 27.0 min
+m step 200/460 | val 3.0147 | 1,646 tok/s | 33.2 min
+m step 250/460 | val 2.8709 | 1,744 tok/s | 39.1 min
+m step 300/460 | val 2.7698 | 1,851 tok/s | 44.3 min
+m step 350/460 | val 2.7042 | 1,937 tok/s | 49.3 min
+m step 400/460 | val 2.6609 | 2,007 tok/s | 54.4 min
+m step 450/460 | val 2.6323 | 2,066 tok/s | 59.5 min
+m step 460/460 | val 2.6279 | 2,068 tok/s | 60.7 min
+--- sample ---
+<|endoftext|>
+Once upon a time, there was a little rabbit. The rabbit was very bad and liked to make water. He had kinds of apples, even if the fox can be fun, even a big tree.
+One day, the little bunny didn't listen to a small boy. He wanted to keep his friend's eyes sad. So, he took a big ball to the big tree. The big man was very happy and ran away.
+The boy and the boy became friends. They played with the blue ball and had fun. The next day, the boy and the boy went on the tree to play with the ball. The big boy was very happy and ate the big ball. They had fun together.
+<|endoftext|>
+=== budget60 l ===
+calibration: 3.14s/micro-step, budget 60 min -> 287 optimizer steps
+model l: 15,735,552 params, dim 384, 8 layers | 16,384 tokens/step
+l step 50/287 | val 4.0978 | 1,237 tok/s | 11.0 min
+l step 100/287 | val 3.3767 | 1,239 tok/s | 22.0 min
+l step 150/287 | val 3.0507 | 1,236 tok/s | 33.1 min
+l step 200/287 | val 2.8597 | 1,240 tok/s | 44.0 min
+l step 250/287 | val 2.7554 | 1,242 tok/s | 55.0 min
+l step 287/287 | val 2.7127 | 1,235 tok/s | 63.5 min
+--- sample ---
+<|endoftext|>
+One day, a big dog named Max was walking in the house. The sun was broken on the ground. Max was very happy. Max wanted to play with the gum, so she held it to Tom.
+Tom said, "Why don't you find the cake, I can't help you." Max was sad and looked, but he knew he had to be safe for him. So, Max and Max played together and were the best of friends.
+<|endoftext|>
+=== budget60 xl ===
+calibration: 6.14s/micro-step, budget 60 min -> 146 optimizer steps
+model xl: 33,238,016 params, dim 512, 10 layers | 16,384 tokens/step
+xl step 50/146 | val 4.2531 | 676 tok/s | 20.2 min
+xl step 100/146 | val 3.5413 | 646 tok/s | 42.3 min
+xl step 146/146 | val 3.3499 | 617 tok/s | 64.6 min
+--- sample ---
+<|endoftext|>
+Once upon a time, there were many friends, a little bird named Max. Tim loved to play with the door again. One day, Lucy always did not want to be the park. They found the big box in the store together.
+One day, Lily thought the cat found a new friend named Lily. She wanted to play with it it. She said, "Yes, I want to play with you!" Ben showed the garden the toy. He was happy to play with his tail.
+Lily and Tom saw a big forest in his tail. She was not mean and scared. Sue felt happy because happy. He asked her mom, "Can I want a new friend!" Tom said, "Now I see a big, but you can reach it. You are not scared."
+<|endoftext|>
+ladder complete

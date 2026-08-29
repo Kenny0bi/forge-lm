@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forge-lm"
+version = "0.1.0"
+description = "Pretraining a family of LLMs end to end on a laptop CPU: from-scratch BPE, RoPE/RMSNorm/SwiGLU transformer, and a fixed-compute scaling study"
+authors = [{ name = "Kenny Obidele" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "torch", "regex"]
+
+[tool.setuptools]
+packages = ["forge"]

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="560" fill="#101418" rx="14"/>
+<text x="46" y="52" fill="#e6edf3" font-size="21" font-weight="bold">at fixed compute, bigger is not better</text>
+<text x="46" y="74" fill="#7d8590" font-size="12.5" font-family="Georgia, serif" font-style="italic">five model sizes, two wall-clock budgets on the same laptop CPU: each curve bottoms out, and the optimum is small</text>
+<line x1="110" y1="447" x2="1100" y2="447" stroke="#2a323b" stroke-width="1"/>
+<text x="100" y="451" fill="#7d8590" font-size="10.5" text-anchor="end">2.5</text>
+<line x1="110" y1="384" x2="1100" y2="384" stroke="#2a323b" stroke-width="1"/>
+<text x="100" y="388" fill="#7d8590" font-size="10.5" text-anchor="end">3.0</text>
+<line x1="110" y1="321" x2="1100" y2="321" stroke="#2a323b" stroke-width="1"/>
+<text x="100" y="325" fill="#7d8590" font-size="10.5" text-anchor="end">3.5</text>
+<line x1="110" y1="257" x2="1100" y2="257" stroke="#2a323b" stroke-width="1"/>
+<text x="100" y="261" fill="#7d8590" font-size="10.5" text-anchor="end">4.0</text>
+<line x1="110" y1="194" x2="1100" y2="194" stroke="#2a323b" stroke-width="1"/>
+<text x="100" y="198" fill="#7d8590" font-size="10.5" text-anchor="end">4.5</text>
+<line x1="110" y1="131" x2="1100" y2="131" stroke="#2a323b" stroke-width="1"/>
+<text x="100" y="135" fill="#7d8590" font-size="10.5" text-anchor="end">5.0</text>
+<text x="175" y="494" fill="#7d8590" font-size="10.5" text-anchor="middle">0.4M</text>
+<text x="417" y="494" fill="#7d8590" font-size="10.5" text-anchor="middle">1.3M</text>
+<text x="701" y="494" fill="#7d8590" font-size="10.5" text-anchor="middle">5.7M</text>
+<text x="893" y="494" fill="#7d8590" font-size="10.5" text-anchor="middle">15.7M</text>
+<text x="1035" y="494" fill="#7d8590" font-size="10.5" text-anchor="middle">33.2M</text>
+<polyline points="175.4,323.9 417.4,355.0 701.2,331.2 892.9,228.3 1034.6,145.3" fill="none" stroke="#58a6ff" stroke-width="2.4" stroke-linejoin="round" opacity="0.9"/>
+<circle cx="175.4" cy="323.9" r="8.5" fill="#58a6ff" opacity="0.95"/>
+<text x="175.4" y="308.4" fill="#58a6ff" font-size="10.5" text-anchor="middle">3.47</text>
+<circle cx="417.4" cy="355.0" r="7.7" fill="#fde68a" opacity="0.95"/>
+<text x="417.4" y="340.3" fill="#58a6ff" font-size="10.5" text-anchor="middle">3.23</text>
+<circle cx="701.2" cy="331.2" r="6.6" fill="#58a6ff" opacity="0.95"/>
+<text x="701.2" y="317.7" fill="#58a6ff" font-size="10.5" text-anchor="middle">3.42</text>
+<circle cx="892.9" cy="228.3" r="5.6" fill="#58a6ff" opacity="0.95"/>
+<text x="892.9" y="215.7" fill="#58a6ff" font-size="10.5" text-anchor="middle">4.23</text>
+<circle cx="1034.6" cy="145.3" r="5.0" fill="#58a6ff" opacity="0.95"/>
+<text x="1034.6" y="133.4" fill="#58a6ff" font-size="10.5" text-anchor="middle">4.88</text>
+<text x="1051" y="149" fill="#58a6ff" font-size="12">20 min</text>
+<polyline points="175.4,409.4 417.4,451.0 701.2,431.0 892.9,420.3 1034.6,339.6" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-linejoin="round" opacity="0.9"/>
+<circle cx="175.4" cy="409.4" r="9.8" fill="#f59e0b" opacity="0.95"/>
+<text x="175.4" y="392.6" fill="#f59e0b" font-size="10.5" text-anchor="middle">2.80</text>
+<circle cx="417.4" cy="451.0" r="9.0" fill="#fde68a" opacity="0.95"/>
+<text x="417.4" y="435.0" fill="#f59e0b" font-size="10.5" text-anchor="middle">2.47</text>
+<circle cx="701.2" cy="431.0" r="7.6" fill="#f59e0b" opacity="0.95"/>
+<text x="701.2" y="416.4" fill="#f59e0b" font-size="10.5" text-anchor="middle">2.63</text>
+<circle cx="892.9" cy="420.3" r="7.1" fill="#f59e0b" opacity="0.95"/>
+<text x="892.9" y="406.2" fill="#f59e0b" font-size="10.5" text-anchor="middle">2.71</text>
+<circle cx="1034.6" cy="339.6" r="6.3" fill="#f59e0b" opacity="0.95"/>
+<text x="1034.6" y="326.3" fill="#f59e0b" font-size="10.5" text-anchor="middle">3.35</text>
+<text x="1051" y="344" fill="#f59e0b" font-size="12">60 min</text>
+<text x="417" y="481" fill="#fde68a" font-size="11.5" text-anchor="middle" font-family="Georgia, serif" font-style="italic">the sweet spot: 1.3M params</text>
+<text x="110" y="530" fill="#7d8590" font-size="10.5">params (log scale) vs val loss (nats) · dot size = tokens the model got to see within its budget · brightest dot = tier winner</text>
+</svg>

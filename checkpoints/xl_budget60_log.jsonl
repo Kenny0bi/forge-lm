@@ -1,0 +1,3 @@
+{"size": "xl", "params": 33238016, "step": 50, "total_steps": 146, "train_loss": 4.36, "val_loss": 4.2531, "lr": 0.00047688550756873766, "tokens": 819200, "flops": 163371496243200.0, "elapsed_s": 1211.6, "tok_per_s": 676.2}
+{"size": "xl", "params": 33238016, "step": 100, "total_steps": 146, "train_loss": 3.5637, "val_loss": 3.5413, "lr": 0.0001932792998934362, "tokens": 1638400, "flops": 326742992486400.0, "elapsed_s": 2536.9, "tok_per_s": 645.8}
+{"size": "xl", "params": 33238016, "step": 146, "total_steps": 146, "train_loss": 3.2373, "val_loss": 3.3499, "lr": 6.006607529498439e-05, "tokens": 2392064, "flops": 477044769030144.0, "elapsed_s": 3875.0, "tok_per_s": 617.3}

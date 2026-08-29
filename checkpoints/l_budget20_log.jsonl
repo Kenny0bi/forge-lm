@@ -1,0 +1,2 @@
+{"size": "l", "params": 15735552, "step": 50, "total_steps": 78, "train_loss": 4.6093, "val_loss": 4.5086, "lr": 0.00023185284794776585, "tokens": 819200, "flops": 77343385190400.0, "elapsed_s": 794.2, "tok_per_s": 1031.4}
+{"size": "l", "params": 15735552, "step": 78, "total_steps": 78, "train_loss": 4.2114, "val_loss": 4.2288, "lr": 6.0230645235428724e-05, "tokens": 1277952, "flops": 120655680897024.0, "elapsed_s": 1249.5, "tok_per_s": 1022.7}

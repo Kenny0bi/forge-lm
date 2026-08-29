@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/tinystories_raw.txt
+data/*.npy
+checkpoints/*.pt
+assets/*.png
+.DS_Store
+nohup.out
+media/

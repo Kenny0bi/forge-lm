@@ -1,0 +1,31 @@
+calibration: 0.31s/micro-step, budget 20 min -> 977 optimizer steps
+model xs: 356,736 params, dim 64, 2 layers | 16,384 tokens/step
+xs step 50/977 | val 6.8180 | 13,439 tok/s | 1.0 min
+xs step 100/977 | val 5.7977 | 13,993 tok/s | 2.0 min
+xs step 150/977 | val 5.1549 | 14,531 tok/s | 2.8 min
+xs step 200/977 | val 4.6260 | 14,831 tok/s | 3.7 min
+xs step 250/977 | val 4.2997 | 15,065 tok/s | 4.5 min
+xs step 300/977 | val 4.0866 | 15,213 tok/s | 5.4 min
+xs step 350/977 | val 3.9343 | 15,332 tok/s | 6.2 min
+xs step 400/977 | val 3.8286 | 15,491 tok/s | 7.1 min
+xs step 450/977 | val 3.7490 | 15,629 tok/s | 7.9 min
+xs step 500/977 | val 3.6890 | 15,729 tok/s | 8.7 min
+xs step 550/977 | val 3.6375 | 15,842 tok/s | 9.5 min
+xs step 600/977 | val 3.5986 | 15,883 tok/s | 10.3 min
+xs step 650/977 | val 3.5683 | 15,922 tok/s | 11.1 min
+xs step 700/977 | val 3.5423 | 15,948 tok/s | 12.0 min
+xs step 750/977 | val 3.5234 | 15,954 tok/s | 12.8 min
+xs step 800/977 | val 3.5071 | 15,967 tok/s | 13.7 min
+xs step 850/977 | val 3.4954 | 15,983 tok/s | 14.5 min
+xs step 900/977 | val 3.4856 | 15,992 tok/s | 15.4 min
+xs step 950/977 | val 3.4783 | 16,008 tok/s | 16.2 min
+xs step 977/977 | val 3.4740 | 16,000 tok/s | 16.7 min
+--- sample ---
+<|endoftext|>
+One day, a little girl named Tim wanted to go home. Tom had a big bug on his toys. He was very very much. He said, "Let's have to play together for her for you."
+"Let's see the ball."
+But Tim was brave and said, "Look, I'm gone, I want to find the cake." His mom said, "Can you to play in the sky."
+Tom said, "Look, I want to help me?" Ben said.
+So, but he didn't know to be a good friends! You are many toys!" Tim and Lily's go at the store. He was happy, and they found a big, there was a little boy.
+When the bear was very happy, she did not want to play. She had a good friends, a little girl named Lily, but he decided to play together. The bird was so happy. It had an idea, and Tom's mom was happy.
+

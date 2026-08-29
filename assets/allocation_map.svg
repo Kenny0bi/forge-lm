@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 600" font-family="Menlo, Consolas, monospace">
+<rect width="1160" height="600" fill="#101418" rx="14"/>
+<text x="46" y="52" fill="#e6edf3" font-size="21" font-weight="bold">the allocation map</text>
+<text x="46" y="74" fill="#7d8590" font-size="12.5" font-family="Georgia, serif" font-style="italic">every run placed by what it spent compute on: parameters (width) vs tokens (depth) · color = the val loss it earned</text>
+<polyline points="120.0,295.2 136.3,301.9 152.5,308.5 168.8,315.1 185.1,321.7 201.4,328.3 217.6,334.9 233.9,341.5 250.2,348.1 266.4,354.7 282.7,361.3 299.0,367.9 315.3,374.5 331.5,381.1 347.8,387.7 364.1,394.3 380.3,400.9 396.6,407.5 412.9,414.1 429.2,420.7 445.4,427.3 461.7,433.9 478.0,440.5 494.2,447.1 510.5,453.7 526.8,460.3 543.1,466.9 559.3,473.5 575.6,480.1 591.9,486.7 608.1,493.3 624.4,499.9" fill="none" stroke="#2a323b" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="624.4" y="492" fill="#7d8590" font-size="10">1e13 FLOPs</text>
+<polyline points="120.0,134.2 136.3,140.8 152.5,147.4 168.8,154.0 185.1,160.6 201.4,167.2 217.6,173.8 233.9,180.4 250.2,187.1 266.4,193.7 282.7,200.3 299.0,206.9 315.3,213.5 331.5,220.1 347.8,226.7 364.1,233.3 380.3,239.9 396.6,246.5 412.9,253.1 429.2,259.7 445.4,266.3 461.7,272.9 478.0,279.5 494.2,286.1 510.5,292.7 526.8,299.3 543.1,305.9 559.3,312.5 575.6,319.1 591.9,325.7 608.1,332.3 624.4,338.9 640.7,345.5 656.9,352.1 673.2,358.7 689.5,365.3 705.8,371.9 722.0,378.5 738.3,385.1 754.6,391.7 770.8,398.3 787.1,404.9 803.4,411.5 819.7,418.1 835.9,424.7 852.2,431.3 868.5,437.9 884.7,444.5 901.0,451.2 917.3,457.8 933.6,464.4 949.8,471.0 966.1,477.6 982.4,484.2 998.6,490.8 1014.9,497.4" fill="none" stroke="#2a323b" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="1014.9" y="489" fill="#7d8590" font-size="10">1e14 FLOPs</text>
+<polyline points="494.2,125.1 510.5,131.7 526.8,138.3 543.1,144.9 559.3,151.5 575.6,158.1 591.9,164.7 608.1,171.3 624.4,177.9 640.7,184.5 656.9,191.1 673.2,197.7 689.5,204.3 705.8,210.9 722.0,217.5 738.3,224.1 754.6,230.7 770.8,237.3 787.1,243.9 803.4,250.5 819.7,257.1 835.9,263.7 852.2,270.3 868.5,276.9 884.7,283.5 901.0,290.1 917.3,296.7 933.6,303.3 949.8,309.9 966.1,316.5 982.4,323.1 998.6,329.7 1014.9,336.4 1031.2,343.0 1047.5,349.6 1063.7,356.2 1080.0,362.8" fill="none" stroke="#2a323b" stroke-width="1.3" stroke-dasharray="5 6"/>
+<text x="1080.0" y="355" fill="#7d8590" font-size="10">1e15 FLOPs</text>
+<circle cx="199.4" cy="241.3" r="9" fill="#f7b635" stroke="#58a6ff" stroke-width="2"/>
+<text x="199.4" y="227.3" fill="#7d8590" font-size="9.5" text-anchor="middle">3.47</text>
+<circle cx="419.4" cy="287.3" r="9" fill="#fad369" stroke="#58a6ff" stroke-width="2"/>
+<text x="419.4" y="273.3" fill="#7d8590" font-size="9.5" text-anchor="middle">3.23</text>
+<circle cx="677.6" cy="361.2" r="9" fill="#f8bd41" stroke="#58a6ff" stroke-width="2"/>
+<text x="677.6" y="347.2" fill="#7d8590" font-size="9.5" text-anchor="middle">3.42</text>
+<circle cx="851.9" cy="418.1" r="9" fill="#c6480b" stroke="#58a6ff" stroke-width="2"/>
+<text x="851.9" y="404.1" fill="#7d8590" font-size="9.5" text-anchor="middle">4.23</text>
+<circle cx="980.8" cy="459.7" r="9" fill="#7f1d0e" stroke="#58a6ff" stroke-width="2"/>
+<text x="980.8" y="445.7" fill="#7d8590" font-size="9.5" text-anchor="middle">4.88</text>
+<circle cx="199.4" cy="160.3" r="9" fill="#fdefb6" stroke="#f59e0b" stroke-width="2"/>
+<text x="199.4" y="146.3" fill="#7d8590" font-size="9.5" text-anchor="middle">2.80</text>
+<circle cx="419.4" cy="209.7" r="9" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+<text x="419.4" y="195.7" fill="#7d8590" font-size="9.5" text-anchor="middle">2.47</text>
+<circle cx="677.6" cy="294.0" r="9" fill="#fef5d1" stroke="#f59e0b" stroke-width="2"/>
+<text x="677.6" y="280.0" fill="#7d8590" font-size="9.5" text-anchor="middle">2.63</text>
+<circle cx="851.9" cy="327.0" r="9" fill="#fef2c4" stroke="#f59e0b" stroke-width="2"/>
+<text x="851.9" y="313.0" fill="#7d8590" font-size="9.5" text-anchor="middle">2.71</text>
+<circle cx="980.8" cy="374.3" r="9" fill="#f9c54f" stroke="#f59e0b" stroke-width="2"/>
+<text x="980.8" y="360.3" fill="#7d8590" font-size="9.5" text-anchor="middle">3.35</text>
+<text x="120" y="528" fill="#7d8590" font-size="10.5">params, log scale (0.36M to 33M)</text>
+<text x="50" y="108" fill="#7d8590" font-size="10.5">tokens seen, log scale</text>
+<text x="830" y="528" fill="#e6edf3" font-size="10.5"><tspan fill="#fffbeb">bright = low loss</tspan> · <tspan fill="#f59e0b">ring: 60 min</tspan> · <tspan fill="#58a6ff">ring: 20 min</tspan></text>
+<text x="120" y="566" fill="#7d8590" font-size="10.5" font-family="Georgia, serif" font-style="italic">the brightest dots hug the middle of each dashed iso-FLOP line: spend a budget on breadth AND depth, never all of one</text>
+</svg>

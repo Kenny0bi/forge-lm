@@ -1,0 +1,19 @@
+corpus: 157,222,177 chars
+  merge 500/3839: ' sor'
+  merge 1000/3839: 'aring'
+  merge 1500/3839: ' snack'
+  merge 2000/3839: ' kitten'
+  merge 2500/3839: 'orry'
+  merge 3000/3839: ' spun'
+  merge 3500/3839: ' competitive'
+tokenizer: trained in 8s, vocab 4096
+  encoded 20,000/191,862 stories (5s)
+  encoded 40,000/191,862 stories (9s)
+  encoded 60,000/191,862 stories (14s)
+  encoded 80,000/191,862 stories (18s)
+  encoded 100,000/191,862 stories (22s)
+  encoded 120,000/191,862 stories (27s)
+  encoded 140,000/191,862 stories (31s)
+  encoded 160,000/191,862 stories (35s)
+  encoded 180,000/191,862 stories (40s)
+encoded 39,503,916 tokens (3.98 bytes/token), train 39,108,877 / val 395,039

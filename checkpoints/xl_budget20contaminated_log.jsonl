@@ -1,0 +1,1 @@
+{"size": "xl", "params": 33238016, "step": 20, "total_steps": 20, "train_loss": 5.6077, "val_loss": 5.6453, "lr": 6.368244808126497e-05, "tokens": 327680, "flops": 65348598497280.0, "elapsed_s": 1070.3, "tok_per_s": 306.2}

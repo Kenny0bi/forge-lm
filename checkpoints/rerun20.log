@@ -1,0 +1,78 @@
+calibration: 0.59s/micro-step, budget 20 min -> 508 optimizer steps
+model xs: 356,736 params, dim 64, 2 layers | 16,384 tokens/step
+xs step 50/508 | val 6.6256 | 13,300 tok/s | 1.0 min
+xs step 100/508 | val 5.7275 | 14,049 tok/s | 1.9 min
+xs step 150/508 | val 5.1300 | 13,908 tok/s | 2.9 min
+xs step 200/508 | val 4.6772 | 14,224 tok/s | 3.8 min
+xs step 250/508 | val 4.4070 | 14,396 tok/s | 4.7 min
+xs step 300/508 | val 4.2435 | 14,165 tok/s | 5.8 min
+xs step 350/508 | val 4.1391 | 14,299 tok/s | 6.7 min
+xs step 400/508 | val 4.0764 | 14,418 tok/s | 7.6 min
+xs step 450/508 | val 4.0366 | 14,612 tok/s | 8.4 min
+xs step 500/508 | val 4.0114 | 14,749 tok/s | 9.3 min
+xs step 508/508 | val 4.0080 | 14,708 tok/s | 9.4 min
+--- sample ---
+<|endoftext|> the ball and, Lily and Lily and started to the garden.
+Once upon a big bug on his toys and said, "Mom, he was very sad and she decided to give the park. She was very happy. She was happy.
+Anna and
+But Tim was a big tree.
+Tim said, "I are you, "No, I will look, they were so happy. Tim saw a little girl named Lily and said, "Look, you to play, I can I would play with the box for very happy to the big of the sun. He looked, and they saw a little dog. They was a new friends.
+One day,
+<|endoftext|>
+calibration: 0.59s/micro-step, budget 20 min -> 506 optimizer steps
+model s: 1,279,232 params, dim 128, 4 layers | 16,384 tokens/step
+s step 50/506 | val 5.5818 | 6,136 tok/s | 2.2 min
+s step 100/506 | val 4.4522 | 6,161 tok/s | 4.4 min
+s step 150/506 | val 3.9441 | 6,198 tok/s | 6.6 min
+s step 200/506 | val 3.6754 | 6,087 tok/s | 9.0 min
+s step 250/506 | val 3.5105 | 6,050 tok/s | 11.3 min
+s step 300/506 | val 3.4003 | 6,057 tok/s | 13.5 min
+s step 350/506 | val 3.3302 | 6,085 tok/s | 15.7 min
+s step 400/506 | val 3.2825 | 6,118 tok/s | 17.9 min
+s step 450/506 | val 3.2512 | 6,106 tok/s | 20.1 min
+s step 500/506 | val 3.2303 | 6,168 tok/s | 22.1 min
+s step 506/506 | val 3.2280 | 6,161 tok/s | 22.4 min
+--- sample ---
+<|endoftext|>
+Once upon a time, there was a little girl named Tim. He had a big room he wanted to play in the garden. He was very happy and tried to learn to his friend. He picked up the room and his mom said, "I'm sorry, something happened. I'm scared of the tree, but you can't get the ball outside. It was a nice boy that lived happily ever.
+"Yes, I have to wear. I am not to play with you," Lily said. "What is a great time!"
+"Why can't know, it's very good to have a lot of yummy water."
+Mom felt sad and said, "Thank you, Lily. I want to stay too!"
+Bip and Lily laughed. They played and played with the toy car. They saw the cake and asked, "Wow?"
+Mia smiled. She did not want to play with it. She did not want to be careful.
+<|endoftext|>
+calibration: 1.70s/micro-step, budget 20 min -> 176 optimizer steps
+model m: 5,721,600 params, dim 256, 6 layers | 16,384 tokens/step
+m step 50/176 | val 4.3534 | 2,258 tok/s | 6.0 min
+m step 100/176 | val 3.6853 | 2,258 tok/s | 12.1 min
+m step 150/176 | val 3.4618 | 2,256 tok/s | 18.2 min
+m step 176/176 | val 3.4161 | 2,244 tok/s | 21.4 min
+--- sample ---
+<|endoftext|>
+Once upon a time, there was a little boy named Tom. Tom would look at the park. One day, Tom wanted to sleep on the floor. He wanted to be fun, but he would be playing with Tim.
+At the dog, the kids saw a small boy named Max. Tim wanted to see the little girl. He took the garden to the ball, something unexpected lived happily. Tim said, "I want to eat the tree. They played with the box with the tree. You can play with the big and be careful.
+They looked scared, but they found a big bear to play with the park. His mom said, "I will be careful, Spot." Tim said, "Yes, he," said. They were very scared. They had a big, and they could hurt the ball.
+The squirrel was very happy! She was very sad and could take the toys down of the tree.
+<|endoftext|>
+calibration: 3.84s/micro-step, budget 20 min -> 78 optimizer steps
+model l: 15,735,552 params, dim 384, 8 layers | 16,384 tokens/step
+l step 50/78 | val 4.5086 | 1,031 tok/s | 13.2 min
+l step 78/78 | val 4.2288 | 1,023 tok/s | 20.8 min
+--- sample ---
+<|endoftext|>
+One day. I will keeps. They were very happy. Lucy and they were very very happy. The ball tried to play with their mom. She went to help. She saw a big little girl are are very happy because. She were happy. Tim and laughed and they saw a friend. She felt happy of him. Then, they to put her mom.
+<|endoftext|>
+calibration: 6.96s/micro-step, budget 20 min -> 43 optimizer steps
+model xl: 33,238,016 params, dim 512, 10 layers | 16,384 tokens/step
+xl step 43/43 | val 4.8839 | 558 tok/s | 21.0 min
+--- sample ---
+<|endoftext|>
+Once a little a big, a little bird.
+One day, and had a small, saw a time is a small. " sad, and did not friends. Tim the time, Lily found a big very big mom. She was a big day, "I to play, a new, " bird.
+" friend, there was very big tree.
+
+The, " bear, They girl named a big box, and he.
+The girl, " ball, a time, it was a time, a big, Tim.
+The not, a little had a big, a big ball.
+<|endoftext|>
+rerun complete
